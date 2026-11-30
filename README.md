@@ -1,8 +1,8 @@
 # Hi, I'm Dev(on) 👋
 
-*Fall coding | Resting and planning ahead | 11.29.2026*
+*Fall coding | Starting the week with fresh code | 11.30.2026*
 
-🔥 364 day streak · 📊 97 this week · 🎯 4031 this year
+🔥 366 day streak · 📊 283 this week · 🎯 4144 this year
 
 ---
 
@@ -39,4 +39,4 @@ The preferred list:
 
 ---
 
-*Auto-updated daily | 2026-11-29*
+*Auto-updated daily | 2026-11-30*
