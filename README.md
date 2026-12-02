@@ -1,8 +1,8 @@
 # Hi, I'm Dev(on) 👋
 
-*Fall coding | Starting the week with fresh code | 11.30.2026*
+*Winter coding | Midweek milestones | 12.2.2026*
 
-🔥 366 day streak · 📊 283 this week · 🎯 4144 this year
+🔥 367 day streak · 📊 209 this week · 🎯 4152 this year
 
 ---
 
@@ -39,4 +39,4 @@ The preferred list:
 
 ---
 
-*Auto-updated daily | 2026-11-30*
+*Auto-updated daily | 2026-12-02*
