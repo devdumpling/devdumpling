@@ -1,8 +1,8 @@
 # Hi, I'm Dev(on) 👋
 
-*Winter coding | Resting and planning ahead | 12.6.2026*
+*Winter coding | Starting the week with fresh code | 12.7.2026*
 
-🔥 365 day streak · 📊 71 this week · 🎯 4220 this year
+🔥 365 day streak · 📊 63 this week · 🎯 4023 this year
 
 ---
 
@@ -39,4 +39,4 @@ The preferred list:
 
 ---
 
-*Auto-updated daily | 2026-12-06*
+*Auto-updated daily | 2026-12-07*
