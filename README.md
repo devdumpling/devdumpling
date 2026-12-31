@@ -1,8 +1,10 @@
 # Hi, I'm Dev(on) 👋
 
-*Winter coding | Midweek milestones | 12.30.2026*
+*Winter coding | Pushing through to Friday | 12.31.2026*
 
-🔥 367 day streak · 📊 8 this week · 🎯 4107 this year
+> Happy New Year's Eve!
+
+🔥 368 day streak · 📊 15 this week · 🎯 4115 this year
 
 ---
 
@@ -39,4 +41,4 @@ The preferred list:
 
 ---
 
-*Auto-updated daily | 2026-12-30*
+*Auto-updated daily | 2026-12-31*
