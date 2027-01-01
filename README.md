@@ -1,10 +1,10 @@
 # Hi, I'm Dev(on) 👋
 
-*Winter coding | Pushing through to Friday | 12.31.2026*
+*Winter coding | Finishing strong | 1.1.2027*
 
-> Happy New Year's Eve!
+> Happy New Year!
 
-🔥 368 day streak · 📊 15 this week · 🎯 4115 this year
+🔥 370 day streak · 📊 19 this week · 🎯 4120 this year
 
 ---
 
@@ -41,4 +41,4 @@ The preferred list:
 
 ---
 
-*Auto-updated daily | 2026-12-31*
+*Auto-updated daily | 2027-01-01*
